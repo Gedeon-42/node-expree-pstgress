@@ -1,0 +1,45 @@
+{
+  "name": "student_mgn",
+  "version": "1.0.0",
+  "description": "we are going to build student management system",
+  "homepage": "https://github.com/Solvit-Africa-Training-Center/node-js-students-management#readme",
+  "bugs": {
+    "url": "https://github.com/Solvit-Africa-Training-Center/node-js-students-management/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Solvit-Africa-Training-Center/node-js-students-management.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon ./src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.0.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
+    "typescript": "^5.9.3",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/swagger-jsdoc": "^6.0.4",
+    "@types/swagger-ui-express": "^4.1.8",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2"
+  }
+}

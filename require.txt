@@ -1,0 +1,50 @@
+1. typescript complire
+2. ts-node
+3. express with typescr express-typescript
+4. nodemon
+5. dotenv
+6. cors
+7. helmet
+8. array 
+
+packages management 
+- npm 
+- yarn workspace  
+- pnpm
+- deno
+
+
+server to run
+--------
+1. port 5000
+
+
+CRUD ENDPOINTS students 
+
+
+Note Import and export
+--------------------------
+export const {Epress }
+export default Express 
+
+--------------------------------------------------------------
+9th Lessons
+------------------
+
+1. environment variable [dev, prod, test, stagging]
+2. folders [ src=> controllers, middlewares, validation schemas, routes, services, config, database  ]
+3. Database [ fs, path ]
+
+======================
+packages are :
+1- dotenv cross-env
+2 - joi or zod 
+
+Format Response 
+must have.
+status code ,
+success,
+message,
+data,
+error
+ 
